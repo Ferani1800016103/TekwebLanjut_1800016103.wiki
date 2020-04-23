@@ -68,3 +68,9 @@
 
 12. Tampilan Pada localhost/buku-alamat
 ![17](https://user-images.githubusercontent.com/62320255/80087564-7814e000-8585-11ea-910b-646b91eee3e9.jpg)
+
+**Kendala selama mengerjakan : **
+1. Laptop rusak dan sampai sekarang belum jadi.
+2. Setelah menunggu 1 minggu, akhirnya bisa mengerjakan menggunakan komputer di kantor ayah, akan tetapi komputer kantor baru bisa digunakan tanggal 18 April 
+3. Dari mulai mengerjakan, Xampp nya tidak bisa digunakan 
+4. Dan baru bisa digunakan tanggal 20 April
