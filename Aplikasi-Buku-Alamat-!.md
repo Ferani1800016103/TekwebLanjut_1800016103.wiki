@@ -11,7 +11,7 @@
 3. Buka cmd /terminal ketik ng add @angular/material membuat choose theme dan bisa memilih warna.
 4. Coding intinya dan ini hasilnya pada setiap coding : 
 
-1. 1. Coding bagian folder app yakni app.module.ts
+   *  Coding bagian folder app yakni app.module.ts
    * Coding bagian app.component.ts
    * Coding bagian app.component.html
 
