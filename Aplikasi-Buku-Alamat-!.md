@@ -51,14 +51,20 @@
 
 
 8. Penambahan Alamat
-![13](https://user-images.githubusercontent.com/62320255/80086818-739bf780-8584-11ea-801a-55d537c02025.jpg)
+![19](https://user-images.githubusercontent.com/62320255/80088087-3cc6e100-8586-11ea-8463-20ef4a40df32.jpg)
+![14](https://user-images.githubusercontent.com/62320255/80088319-8ca5a800-8586-11ea-9801-7f91ec6cf22f.jpg)
 
 9. Detail Alamat
 ![15-a](https://user-images.githubusercontent.com/62320255/80087046-c5dd1880-8584-11ea-94db-3af60726c6b9.jpg)
 ![15](https://user-images.githubusercontent.com/62320255/80086941-9d551e80-8584-11ea-8753-27f72818e362.jpg)
 
-10. Delete Alamat
+10. Edit Alamat
+![18](https://user-images.githubusercontent.com/62320255/80088219-67b13500-8586-11ea-86e1-094f705ac593.jpg)
+![13](https://user-images.githubusercontent.com/62320255/80086818-739bf780-8584-11ea-801a-55d537c02025.jpg)
 
-11. Aplikasi Buku Alamat Setelah Di Delete
+11. Delete Alamat
+![16](https://user-images.githubusercontent.com/62320255/80087560-7519ef80-8585-11ea-8519-92a256c7dad0.jpg)
+![17](https://user-images.githubusercontent.com/62320255/80087564-7814e000-8585-11ea-910b-646b91eee3e9.jpg)
+
 12. Tampilan Pada localhost/buku-alamat
-13. 
+![17](https://user-images.githubusercontent.com/62320255/80087564-7814e000-8585-11ea-910b-646b91eee3e9.jpg)
