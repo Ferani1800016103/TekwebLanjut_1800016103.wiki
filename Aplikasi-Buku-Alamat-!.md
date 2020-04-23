@@ -11,9 +11,9 @@
 3. Buka cmd /terminal ketik ng add @angular/material membuat choose theme dan bisa memilih warna.
 4. Coding intinya dan ini hasilnya pada setiap coding : 
 
- * a. Coding bagian folder app yakni app.module.ts
- * b. Coding bagian app.component.ts
- * c. Coding bagian app.component.html
+   * Coding bagian folder app yakni app.module.ts
+   * Coding bagian app.component.ts
+   * Coding bagian app.component.html
 
 5. Buatlah folder baru dengan ng g service api di cmd dan dilanjutkan dengan codingan bagian api.service.ts
 6. Lalu buat folder baru di dalam buku-alamat/src dengan menuliskan ng generate component tambah-alamat pada cmd lalu tuliskan codinganya pada tambah-alamat.component.ts
